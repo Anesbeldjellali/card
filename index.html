@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Card</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<style>
+*{
+    margin: 0; padding: 0; box-sizing: border-box;
+}
+body{
+    display: flex; justify-content: center; align-items: center;
+    height: 100vh; background: linear-gradient(red,black); 
+    font-family: sans-serif;
+}
+.parent{
+    height: 370px; width: 300px; background: url(pic.jpg) center center no-repeat;
+    background-size: 370px; transition: background ease-in-out .86s;
+    border-radius: 30px; box-shadow: 2px 2px 14px rgba(0, 0, 0, 0.4);
+}    
+.info{
+    text-align: start; display: flex;flex-direction: column; margin: 100px 0 10px 10px;
+}
+.info span{
+    color: #a38282; font-size: 18px; letter-spacing: .2px;
+    font-weight: bold; margin-top: 4px;
+}
+.social{
+    margin-left: 10px; margin-top: 10px;
+}
+.social a {
+    font-size: 18px; padding: 5px;
+    color: #a38282;
+}
+.parent:hover{
+    background: url(pic.jpg) left center no-repeat; background-size: 570px;
+}
+.info,
+.social{
+    opacity: 0; transition: opacity 0.86s;
+}
+.parent:hover .info,
+.parent:hover .social{
+    opacity: 1;
+}
+a i:hover{
+    scale: 1.2; transition: all .5s ease;
+}
+</style>
+<body>
+    <div class="parent">
+        <div class="info">
+            <span>ANES</span> 
+            <span>BELDJELLALI</span> 
+            <span>Web Developer</span>
+            <span>(Front End)</span>
+        </div>
+        <div class="social">
+            <a href="https://github.com/Anesbeldjellali"><i class="fa-brands fa-github"></i></a>
+            <a href="https://www.instagram.com/anes_beldjellali/"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.linkedin.com/in/anes-beldjellali-a9a050287"><i class="fa-brands fa-linkedin"></i></a>       
+            <a href="https://www.facebook.com/anes.beldjelalli"><i class="fa-brands fa-facebook"></i></a>
+         </div>
+    </div>
+</body>
+</html>
